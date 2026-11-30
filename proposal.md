@@ -15,21 +15,21 @@
 <mark>How can we investigate it:</mark>
 
 - We will use [ duration_ms ]  as our independent variable and [ popularity ] as our target variable. First, we will convert song duration from milliseconds into minutes for easier interpretation. We will group songs into three categories: short (under 3 minutes), medium (3–4 minutes), and long (over 4 minutes). We will then calculate and compare the average popularity scores of each group using a bar chart and box plot. We can also make a scatter plot to examine whether there is a correlation between song duration and popularity.
-- Question 2 : Does explicit content influence a song's popularity?
+- ><u>Question 2 : Does explicit content influence a song's popularity?</mark></u>
 
-Why it matters?
+<mark>Why it matters?</mark>
 
-Explicit content may influence a song's target audience, as some people feel more connected to songs with explicit language, while others find it improper. Record labels need to understand whether songs containing explicit lyrics perform differently from clean versions, as this could affect marketing strategies and decisions about releasing alternative versions of songs.
+- Explicit content may influence a song's target audience, as some people feel more connected to songs with explicit language, while others find it improper. Record labels need to understand whether songs containing explicit lyrics perform differently from clean versions, as this could affect marketing strategies and decisions about releasing alternative versions of songs.
 
-How can we investigate it?
+<mark>How can we investigate it?</mark>
 
-We will use [ explicit ] as our grouping variable and popularity as our target variable. We will divide the dataset into two groups: explicit songs (True) and non-explicit songs (False). We will calculate the average and median popularity scores for both groups and compare their distributions using side-by-side box plots. This will help us determine whether explicit content is associated with higher or lower popularity scores.
-Hypothesis 3 : Songs with high danceability and high energy lead to greater song popularity.
+- We will use [ explicit ] as our grouping variable and popularity as our target variable. We will divide the dataset into two groups: explicit songs (True) and non-explicit songs (False). We will calculate the average and median popularity scores for both groups and compare their distributions using side-by-side box plots. This will help us determine whether explicit content is associated with higher or lower popularity scores.
+><u>Hypothesis 3 : Songs with high danceability and high energy lead to greater song popularity.</mark></u>
 
-Why it matters?
+<mark>Why it matters?</mark>
 
-Identifying whether songs with both danceability and high energy tend to be more popular could help record labels recognise potentially successful musical styles and guide artist development.
+- Identifying whether songs with both danceability and high energy tend to be more popular could help record labels recognise potentially successful musical styles and guide artist development.
 
-How can we investigate it?
+<mark>How can we investigate it?</mark>
 
-We will use [ danceability ] and [ energy ] as our independent variables and [ popularity ] as our target variable. We can divide songs into four groups based on whether their danceability and energy scores are above or below 0.5, creating high-danceability/high-energy, high-danceability/low-energy, low-danceability/high-energy, and low-danceability/low-energy categories. We can calculate the average popularity score for each group and compare them using a bar chart. We can also use scatter plots to examine the relationship between these two audio characteristics and the song's popularity.
+- We will use [ danceability ] and [ energy ] as our independent variables and [ popularity ] as our target variable. We can divide songs into four groups based on whether their danceability and energy scores are above or below 0.5, creating high-danceability/high-energy, high-danceability/low-energy, low-danceability/high-energy, and low-danceability/low-energy categories. We can calculate the average popularity score for each group and compare them using a bar chart. We can also use scatter plots to examine the relationship between these two audio characteristics and the song's popularity.
