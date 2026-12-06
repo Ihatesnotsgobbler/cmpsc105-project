@@ -7,7 +7,7 @@
 3. 
  - Testing whether songs under 2 minutes and 30 seconds have higher average popularity than standard-length songs uses the null hypothesis that short songs do not have a higher mean popularity than standard songs, and the alternative hypothesis that short songs have a higher mean popularity. In the 2,000-shuffle simulation, short songs (12,805 tracks, mean popularity 30.0689) actually averaged lower popularity than standard-length songs (76,936 tracks, mean popularity 33.7193), giving an observed difference of -3.6504 and a one-sided p-value of 1.0000. We fail to reject the null hypothesis, concluding that shorter tracks do not yield higher average popularity and the executive's assumption is not supported
 # Project pitch: Data Exploration 
-- ><u>Question 1 : Are shorter songs more popular than longer songs</mark></u>
+><u>Question 1 : Are shorter songs more popular than longer songs</mark></u>
 
 <mark>Why it matters:</mark>
 - Shorter songs might encourage listeners to replay the track more often and potentially increase the song's overall streams. Understanding whether song duration is associated with popularity could help record labels make informed decisions about song production and recommended track lengths.
@@ -15,7 +15,7 @@
 <mark>How can we investigate it:</mark>
 
 - We will use [ duration_ms ]  as our independent variable and [ popularity ] as our target variable. First, we will convert song duration from milliseconds into minutes for easier interpretation. We will group songs into three categories: short (under 3 minutes), medium (3–4 minutes), and long (over 4 minutes). We will then calculate and compare the average popularity scores of each group using a bar chart and box plot. We can also make a scatter plot to examine whether there is a correlation between song duration and popularity.
-- ><u>Question 2 : Does explicit content influence a song's popularity?</mark></u>
+><u>Question 2 : Does explicit content influence a song's popularity?</mark></u>
 
 <mark>Why it matters?</mark>
 
